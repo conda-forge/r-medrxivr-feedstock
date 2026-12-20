@@ -3,7 +3,7 @@
 
 package:
   name: r-medrxivr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8b724989da0f4b4c54aef65569ede48e001b01bc77da379793c76ec2ffcc47b3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
